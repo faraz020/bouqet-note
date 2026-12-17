@@ -6,12 +6,13 @@
   <meta name="theme-color" content="#050505">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="A little bouquet, a little music, and a note from my heart.">
-  <title>A bouquet & a note, for you</title>
+  <title>For my Polaris · A bouquet & a note</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='50'%3E🌸%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
 <body>
+  <audio id="song" src="song.mp3#t=161" preload="auto"></audio>
   <header class="masthead">
     <a class="wordmark" href="./" aria-label="A bouquet for you"><span aria-hidden="true">✳</span> a little love</a>
     <span class="edition">a bouquet & a note</span>
@@ -31,7 +32,7 @@
 
     <article class="note" aria-labelledby="note-title">
       <p class="eyebrow"><span aria-hidden="true">✧</span> This is today's note</p>
-      <h1 id="note-title">For you,<br><em>always.</em></h1>
+      <h1 id="note-title">For my<br><em>Polaris</em></h1>
       <div class="note-body">
         <p class="opening">I love you, and I've always admired you.</p>
         <p>For me, there has never been and never will be a girl as beautiful and good as you.</p>
@@ -40,14 +41,12 @@
       </div>
       <p class="signature">With all my love <span aria-hidden="true">♡</span></p>
       <div class="note-rule" aria-hidden="true"></div>
-      <details id="music" class="music">
-        <summary><span class="music-icon" aria-hidden="true">♫</span><span><strong>A song for this moment</strong><small>Car's Outside · James Arthur</small></span><span class="music-arrow" aria-hidden="true">⌄</span></summary>
-        <div class="music-content">
-          <div class="player-shell"><div id="song-player"></div></div>
-          <p id="music-status" role="status">Starting at the part that made me think of you.</p>
-          <a href="https://www.youtube.com/watch?v=v27COkZT4GY&t=167s" target="_blank" rel="noopener noreferrer">Listen on YouTube <span aria-hidden="true">↗</span></a>
-        </div>
-      </details>
+      <div class="music">
+        <button id="sound" class="sound-toggle" type="button" aria-pressed="false" aria-label="Play Car's Outside by James Arthur">
+          <span class="music-icon" aria-hidden="true">♫</span><span class="song-title"><strong>Our song</strong><small>Car's Outside · James Arthur</small></span><span id="sound-label" class="sound-label">Play</span>
+        </button>
+        <p id="music-status" class="music-status" role="status"></p>
+      </div>
     </article>
   </main>
 
@@ -63,6 +62,6 @@
       <button id="quiet-open" class="quiet-button" type="button">Just the flowers, for now</button>
     </div>
   </section>
-  <noscript><style>.invitation{display:none}</style><p class="noscript-note">Your bouquet and note are here. <a href="https://www.youtube.com/watch?v=v27COkZT4GY&t=167s">Play your song on YouTube.</a></p></noscript>
+  <noscript><style>.invitation{display:none}</style><p class="noscript-note">Your bouquet and note are here. <a href="song.mp3#t=161">Play our song.</a></p></noscript>
 </body>
 </html>

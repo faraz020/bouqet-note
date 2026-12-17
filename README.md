@@ -1,6 +1,6 @@
-# A bouquet & a note
+# For my Polaris
 
-A small, responsive gift page: the original pink lily bouquet and blue butterfly, a personal note, and **Car's Outside by James Arthur**, starting at **2:47**.
+A small, responsive gift page: the original pink lily bouquet and blue butterfly, a personal note, and **Car's Outside by James Arthur**, starting at **2:41**.
 
 ## Deploy to Vercel
 
@@ -8,11 +8,11 @@ Import this repository in Vercel. Choose **Other** as the framework preset, leav
 
 ## Preview locally
 
-Run `python -m http.server 8080` in this folder and visit `http://localhost:8080`. Use HTTP rather than opening the file directly so the YouTube player has a valid origin.
+Run `python -m http.server 8080` in this folder and visit `http://localhost:8080`.
 
 ## Music
 
-The opening button reveals the note and requests playback from the official YouTube player at 167 seconds. If the official lyric video is unavailable, it tries the label-provided audio version. Some browsers require tapping the player's play button. The player remains visible while playing; closing the music panel pauses it. A direct YouTube link starts at the same point if embedding is unavailable. No song recording is downloaded or redistributed. YouTube playback requires an internet connection and can depend on regional availability. During the local Chrome test, YouTube returned “video unavailable” for both official embeds; the fallback link remains usable. Playback on the eventual Vercel domain has not been verified.
+The user-provided MP3 is bundled as `song.mp3`. Opening the bouquet plays it directly from **2:41 (161 seconds)**, with no third-party player or video overlay. The small **Our song** button pauses and resumes it; after the song ends, it loops from the same 2:41 cue. The quiet opening option leaves music off until the button is tapped. Browser restrictions may require tapping that button to start playback.
 
 ## Bouquet source & credits
 
