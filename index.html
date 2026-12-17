@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="A little bouquet, a little music, and a note from my heart.">
+  <title>A bouquet & a note, for you</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='50'%3E🌸%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="A bouquet for you"><span aria-hidden="true">✳</span> a little love</a>
+    <span class="edition">a bouquet & a note</span>
+  </header>
+
+  <main id="gift">
+    <section class="bouquet" aria-label="A pink lily bouquet with a blue butterfly">
+      <div class="flower-glow" aria-hidden="true"></div>
+      <video id="bouquet" width="720" height="1280" poster="bouquet.webp" preload="auto" muted playsinline aria-label="An animated bouquet of pink lilies, roses, and a blue butterfly">
+        <source src="bouquet.mp4" type="video/mp4">
+        Your browser cannot play the animation. The bouquet is shown as a still image.
+      </video>
+      <div class="bouquet-caption"><span class="line"></span><span>picked for you. kept forever.</span><span class="line"></span></div>
+      <button id="replay" class="text-button" type="button" aria-label="Replay the bouquet blooming">↻ <span>Watch it bloom again</span></button>
+      <p id="video-status" class="sr-only" role="status"></p>
+    </section>
+
+    <article class="note" aria-labelledby="note-title">
+      <p class="eyebrow"><span aria-hidden="true">✧</span> This is today's note</p>
+      <h1 id="note-title">For you,<br><em>always.</em></h1>
+      <div class="note-body">
+        <p class="opening">I love you, and I've always admired you.</p>
+        <p>For me, there has never been and never will be a girl as beautiful and good as you.</p>
+        <p>You're smart, attractive, and honest.</p>
+        <p>There's nothing I would change about you, darling.</p>
+      </div>
+      <p class="signature">With all my love <span aria-hidden="true">♡</span></p>
+      <div class="note-rule" aria-hidden="true"></div>
+      <details id="music" class="music">
+        <summary><span class="music-icon" aria-hidden="true">♫</span><span><strong>A song for this moment</strong><small>Car's Outside · James Arthur</small></span><span class="music-arrow" aria-hidden="true">⌄</span></summary>
+        <div class="music-content">
+          <div class="player-shell"><div id="song-player"></div></div>
+          <p id="music-status" role="status">Starting at the part that made me think of you.</p>
+          <a href="https://www.youtube.com/watch?v=v27COkZT4GY&t=167s" target="_blank" rel="noopener noreferrer">Listen on YouTube <span aria-hidden="true">↗</span></a>
+        </div>
+      </details>
+    </article>
+  </main>
+
+  <footer><span>Just a small reminder of how much you mean to me.</span><span class="footer-heart" aria-hidden="true">♡</span></footer>
+
+  <section id="invitation" class="invitation" role="dialog" aria-modal="true" aria-labelledby="invitation-title">
+    <div class="invitation-inner">
+      <span class="invitation-flower" aria-hidden="true">✳</span>
+      <p class="eyebrow">a little something, just for you</p>
+      <h2 id="invitation-title">Some flowers.<br><em>And a piece of my heart.</em></h2>
+      <p>A bouquet, a song, and something I've been meaning to tell you.</p>
+      <button id="open" class="open-button" type="button">Open your bouquet <span aria-hidden="true">↗</span></button>
+      <button id="quiet-open" class="quiet-button" type="button">Just the flowers, for now</button>
+    </div>
+  </section>
+  <noscript><style>.invitation{display:none}</style><p class="noscript-note">Your bouquet and note are here. <a href="https://www.youtube.com/watch?v=v27COkZT4GY&t=167s">Play your song on YouTube.</a></p></noscript>
+</body>
+</html>
